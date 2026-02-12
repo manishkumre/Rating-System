@@ -1,0 +1,19 @@
+body {
+    background: #f8f9fa;
+}
+
+.rating-cell {
+    cursor: pointer;
+    min-width: 140px;
+}
+
+.rating-score {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+#ratingInput i,
+.rating-readonly i {
+    color: #ffb300;
+    margin-right: 2px;
+}
